@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "lethimcook",
+    "slug": "lethimcook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./LETHIMCOOK - IconKitchen-Output/ios/Icon-App-2023.png",
+    "scheme": "lethimcook",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./LETHIMCOOK - IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+        "backgroundColor": "./LETHIMCOOK - IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_background.png"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./LETHIMCOOK - IconKitchen-Output/web/favicon.ico"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./LETHIMCOOK - IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "./LETHIMCOOK - IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_background.png"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
